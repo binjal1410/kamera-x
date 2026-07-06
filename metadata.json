@@ -1,0 +1,6 @@
+{
+  "name": "Kamera X",
+  "description": "A soft, cute generative art and retro camera app featuring artistic filters like Basquiat, Cubism, Book Mosaic, and Cinematic film. Built with pastel lavender and warm orange accents.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

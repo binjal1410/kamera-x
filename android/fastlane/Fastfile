@@ -1,0 +1,21 @@
+default_platform(:android)
+
+platform :android do
+  desc "Kompilasi AAB Rilis dan Unggah Otomatis ke Track Internal Testing Google Play Store"
+  lane :internal do
+    # 1. Compile release Android App Bundle (AAB) via gradle wrapper
+    gradle(
+      task: "bundle",
+      build_type: "Release"
+    )
+
+    # 2. Upload the compiled .aab file directly to the internal testing track
+    upload_to_play_store(
+      track: "internal",
+      aab: "app/build/outputs/bundle/release/app-release.aab",
+      skip_upload_metadata: true,
+      skip_upload_images: true,
+      skip_upload_screenshots: true
+    )
+  end
+end

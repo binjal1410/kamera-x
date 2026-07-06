@@ -1,0 +1,2 @@
+json_key_file("play-store-api-key.json")
+package_name("com.kamerax.generativeart")
